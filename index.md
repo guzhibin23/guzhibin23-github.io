@@ -15,13 +15,12 @@ I am actively recruiting motivated students and research assistants, including u
 </p>
   
 ## News
+- **[Sep. 2026]** I have been invited to serve as an **Area Chair** for the ICLR 2027.
 - **[May. 2026]** One paper has been accepted by ICML 2026.
 - **[Jan. 2026]** Three papers have been accepted by ICLR 2026.
 - **[Jan. 2026]** I have been invited to serve as an **Area Chair** for the IJCNN 2026.
 - **[Oct. 2025]** I have been invited to serve as an **Area Chair** for the ICASSP 2026.
 - **[Oct. 2025]** I have been invited to serve as a reviewer for ICML 2026 and IJCAI 2026.
-- **[Sep. 2025]** Two papers have been accepted by NeurIPS 2025.
-- **[Feb. 2025]** I have been invited to serve as a reviewer for ICCV 2025 and NeurIPS 2025.
 
 ## Selected Publications (*Corresponding author)
 - **2026**
@@ -53,6 +52,7 @@ I am actively recruiting motivated students and research assistants, including u
 ### Conference Service
 
 - **Area Chair**
+  - The Fifteenth International Conference on Learning Representations (**ICLR, 2027**)
   - IEEE International Conference on Acoustics, Speech, and Signal Processing (**ICASSP, 2026**)
   - International Joint Conference on Neural Networks (**IJCNN, 2025-2027**)
   - IEEE Visual Communications and Image Processing  (**VCIP, 2026**)
