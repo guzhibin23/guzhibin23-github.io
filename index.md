@@ -9,10 +9,6 @@ I am Zhibin Gu (谷志斌), currently a Distinguished Associate Professor at Heb
 <p>
 My research interests lie in <strong>machine learning and data mining</strong>, with a particular focus on <strong>multi-view clustering</strong> and <strong>time series forecasting</strong>.
 </p>
-
-<p style="color:red;">
-I am actively recruiting motivated students and research assistants, including undergraduates, who are interested in machine learning, data mining, and related areas. Remote collaboration is welcome. Interested candidates are encouraged to contact me for further discussion.
-</p>
   
 ## News
 - **[Sep. 2026]** I have been invited to serve as an **Area Chair** for the ICLR 2027.
