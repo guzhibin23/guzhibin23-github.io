@@ -26,6 +26,7 @@ My research interests lie in <strong>machine learning and data mining</strong>, 
   - **Zhibin Gu**, Zhenhao Zhong, Xi Zhang, Bing Li*. Constant Degree Matrix-Driven Incomplete Multi-View Clustering via Connectivity-Structure and Embedding Tensor Learning. **ICLR 2026** [Code](https://github.com/guzhibin23/CAMEL) 
   - **Zhibin Gu**, Songhe Feng*. Twin Tensor Learning for Consistency and Inconsistency: A Unified Affinity Learning Framework for Multi-View Clustering. **IEEE TMM (CCF A)**
   - Yaqian Zhou, Zhenghao Fang, **Zhibin Gu**, Song Yang, Yan Wang. Instance and Prototype Contrastive Learning for Multi-View 3D Model Retrieval and Classification. **IPM (CCF B)**
+  - Zhendong Wang, **Zhibin Gu**, Ziqi Zhang, Zongyang Ma, Bing Li, Cheng Xu, Songyin Dai, Ying Wang, Hongzhe Liu. A unified framework for early childhood image captioning via knowledge-grounded metrics and process-level reinforcement. **EAAI**
 
 - **2025**  
   - **Zhibin Gu**, Weili Wang*. Hypergraph-Enhanced Contrastive Learning for Multi-View Clustering with Hyper-Laplacian Regularization. **NeurIPS 2025 (CCF A)** [Code](https://github.com/guzhibin23/HOPER)
